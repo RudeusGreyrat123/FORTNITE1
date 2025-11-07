@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FortShop - Инструкция по активации</title>
+  <link rel="stylesheet" href="css/activate.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
+</head>
+<body>
+
+  <!-- Геро-секция -->
+  <section class="hero">
+    <img src="gallery/activate/activ.png" alt="Инструкция по активации" class="hero-bg" />
+    <div class="hero-overlay"></div>
+
+    <!-- Шапка сайта -->
+    <header class="site-header">
+      <div class="logo">FORTSHOP</div>
+      <button class="mobile-menu-toggle" aria-label="Открыть меню">☰</button>
+      <nav class="main-menu">
+        <a href="index.html" class="menu-link">Главная</a>
+        <a href="activate.html" class="menu-link active">Инструкция по активации</a>
+        <a href="techsup.html" class="menu-link">Техническая поддержка</a>
+        <a href="comments.html" class="menu-link">Отзывы</a>
+      </nav>
+    </header>
+  </section>
+
+  <!-- Основной контент -->
+  <main class="page-content">
+    <div class="content-container">
+      <h2 class="section-title">Как создать аккаунт Microsoft</h2>
+      <ol class="instruction-list">
+        <li>
+          Зайти на сайт <a href="https://www.microsoft.com" target="_blank" class="content-link">microsoft.com</a> и создать аккаунт.
+          <p class="note">
+            Дату рождения ОБЯЗАТЕЛЬНО выбирать так, чтобы вам было 18 или более лет. Распространённая проблема: долго загружается страница после ввода кода с почты. В этом случае необходимо вернуться назад и ввести код ещё раз (может потребоваться несколько попыток).
+          </p>
+        </li>
+        <li>
+          После того, как учётная запись Microsoft создана, перейдите на сайт 
+          <a href="https://www.xbox.com" target="_blank" class="content-link">xbox.com</a>, нажмите «Войти», затем примите соглашение.
+        </li>
+        <li>Учётная запись XBOX успешно создана.</li>
+      </ol>
+
+      <h2 class="section-title section-spacing">Привязка Xbox аккаунта к Epic</h2>
+      <ol class="instruction-list" start="4">
+        <li>Откройте <a href="https://epicgames.com" target="_blank" class="content-link">epicgames.com</a></li>
+        <li>Нажмите «Войти» в правом верхнем углу и войдите в свою учётную запись Epic Games.</li>
+        <li>Наведите указатель мыши на своё имя и нажмите «Учётная запись».</li>
+        <li>Перейдите в раздел «Соединения», затем выберите «Учётные записи».</li>
+        <li>Нажмите «Подключить» напротив нужной учётной записи.</li>
+        <li>Нажмите «Привязка учётной записи».</li>
+        <li>Войдите в учётную запись Xbox в появившемся окне и нажмите «Продолжить».</li>
+        <li>Ваша учётная запись Xbox теперь успешно привязана к учётной записи Epic Games.</li>
+      </ol>
+
+      <div class="important-note">
+        <h3>ВАЖНО!</h3>
+        <p>
+          Если вы играете на PlayStation, аналогично должен быть подключен PSN. 
+          После оплаты товара сообщите полученный номер заказа и ваш Xbox-аккаунт администратору в чате в правом нижнем углу. 
+          Будьте онлайн и ожидайте активации оплаченного товара.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="gallery/main_page/commnets/epic.png" alt="Epic Games Logo" />
+      </div>
+      <div class="footer-socials">
+        <span class="socials-text">Наши соцсети</span>
+        <div class="social-icons">
+          <a href="#" class="footer-social-icon">
+            <img src="/gallery/main_page/commnets/face.png" alt="Facebook">
+          </a>
+          <a href="#" class="footer-social-icon">
+            <img src="/gallery/main_page/commnets/twit.png" alt="Twitter">
+          </a>
+          <a href="#" class="footer-social-icon">
+            <img src="/gallery/main_page/commnets/ytbe.png" alt="YouTube">
+          </a>
+        </div>
+      </div>
+      <p class="footer-copyright">
+        <img src="gallery/main_page/commnets/collab.png" alt="Collaboration">
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Мобильное меню
+    document.addEventListener('DOMContentLoaded', function() {
+      const menuToggle = document.querySelector('.mobile-menu-toggle');
+      const mainMenu = document.querySelector('.main-menu');
+      
+      menuToggle.addEventListener('click', function() {
+        mainMenu.classList.toggle('mobile-menu-open');
+        menuToggle.textContent = mainMenu.classList.contains('mobile-menu-open') ? '✕' : '☰';
+      });
+      
+      // Закрытие меню при клике на ссылку
+      document.querySelectorAll('.menu-link').forEach(link => {
+        link.addEventListener('click', function() {
+          mainMenu.classList.remove('mobile-menu-open');
+          menuToggle.textContent = '☰';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

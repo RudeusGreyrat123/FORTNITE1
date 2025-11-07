@@ -1,0 +1,185 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Изображение */
+.hero img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Полупрозрачный слой для улучшения читаемости текста */
+.hero .bg-black {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+
+/* Шапка сайта */
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent; /* Прозрачный фон */
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.main-menu a {
+  color: #d6b6b6;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+
+.main-menu a:hover {
+  color: white;
+}
+
+/* Основной контент */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d22f2f;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eee;
+}
+
+.mt-10 {
+  margin-top: 3rem;
+}
+
+/* Список инструкций */
+.instruction-list {
+  list-style: decimal inside;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+  font-size: 25px;
+}
+
+.instruction-list li {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-left: 4px solid #d22f2f;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+}
+
+.instruction-list li:hover {
+  background-color: #fafafa;
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 0.5rem;
+  display: block;
+  font-weight: normal;
+}
+
+/* Важное уведомление */
+.important-note {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+  margin-top: 2rem;
+}
+
+.important-note h3 {
+  color: #856404;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.important-note p {
+  margin: 0;
+  color: #856404;
+}
+
+/* Ссылки */
+.page-content a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.page-content a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.footer-logo {
+  width: 100px;
+  height: auto;
+}
+
+.footer-socials {
+  float: right;
+  display: flex;
+  gap: 1rem;
+  margin-top: -4rem;
+}
+
+.footer-social-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
